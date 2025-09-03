@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bhagavad Gita – Read Offline, Daily Shloka & Translations</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Tiro+Devanagari+Hindi:wght@400&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #F8F9FA; /* Light gray background, similar to app */
+        }
+        .font-hindi {
+            font-family: 'Tiro Devanagari Hindi', serif;
+        }
+        .accent-text {
+            color: #D9534F; /* Red accent color from the app's heart icon */
+        }
+        .accent-bg {
+            background-color: #D9534F;
+        }
+        .accent-bg-hover:hover {
+            background-color: #C94A46;
+        }
+        .feature-card {
+            background-color: #FFFFFF;
+            border: 1px solid #e5e7eb; /* Subtle border */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.08), 0 8px 10px -6px rgba(0, 0, 0, 0.05);
+        }
+        
+        /* Animation styles */
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: opacity 0.8s ease-out, transform 0.6s ease-out;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-white/90 backdrop-blur-md sticky top-0 z-50 border-b border-gray-200">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <span class="text-2xl" role="img" aria-label="om symbol">🕉️</span>
+                <h1 class="text-xl md:text-2xl font-bold text-gray-800">Gita.</h1>
+            </div>
+            <a href="#" class="accent-bg text-white font-bold py-2 px-5 rounded-lg shadow-md accent-bg-hover transition-all duration-300 transform hover:scale-105">
+                Download
+            </a>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="bg-gradient-to-b from-white to-[#F8F9FA] text-gray-800 py-20 md:py-32">
+            <div class="container mx-auto text-center px-6">
+                <h2 class="text-3xl md:text-5xl font-bold mb-4 leading-tight reveal">Eternal Wisdom in Your Pocket.</h2>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-600 reveal" style="transition-delay: 150ms;">Discover the eternal wisdom of the Bhagavad Gita in a simple, modern, and offline way. Our app is designed for readers of all ages who wish to explore the teachings of Lord Krishna without distractions.</p>
+                <div class="flex justify-center items-center gap-4 flex-wrap reveal" style="transition-delay: 300ms;">
+                    <a href="#">
+                        <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="h-16 hover:opacity-90 transition-opacity">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Features Section -->
+        <section id="features" class="py-16 md:py-24">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-12 reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold">Key Features of the <span class="accent-text">Gita App</span></h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">Everything you need for a distraction-free and profound reading experience.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Feature Cards -->
+                    <div class="feature-card p-6 rounded-lg reveal">
+                        <h3 class="text-xl font-semibold mb-2">Complete Offline Access</h3>
+                        <p class="text-gray-500">Read all 18 chapters and 700 shlokas of the Gita without needing the internet. Carry the teachings with you wherever you go.</p>
+                    </div>
+                    <div class="feature-card p-6 rounded-lg reveal" style="transition-delay: 100ms;">
+                        <h3 class="text-xl font-semibold mb-2">Daily Shloka</h3>
+                        <p class="text-gray-500">Get a “Shloka of the Day” delivered inside the app to reflect upon. Start your mornings with divine wisdom and spiritual motivation.</p>
+                    </div>
+                    <div class="feature-card p-6 rounded-lg reveal" style="transition-delay: 200ms;">
+                        <h3 class="text-xl font-semibold mb-2">Multi-Language Translations</h3>
+                        <p class="text-gray-500">Understand each verse deeply with accurate translations. Learn shlokas in Sanskrit while exploring clear meanings in Hindi and English.</p>
+                    </div>
+                    <div class="feature-card p-6 rounded-lg reveal">
+                         <h3 class="text-xl font-semibold mb-2">Word-by-Word Meaning</h3>
+                         <p class="text-gray-500">Every shloka comes with a sentence-level explanation so even beginners can easily grasp the teachings.</p>
+                    </div>
+                    <div class="feature-card p-6 rounded-lg reveal" style="transition-delay: 100ms;">
+                        <h3 class="text-xl font-semibold mb-2">Track Your Progress</h3>
+                        <p class="text-gray-500">Stay motivated by keeping track of your reading journey. Mark completed chapters and measure how much of the Gita you’ve covered.</p>
+                    </div>
+                    <div class="feature-card p-6 rounded-lg reveal" style="transition-delay: 200ms;">
+                        <h3 class="text-xl font-semibold mb-2">Clean & Minimal UI</h3>
+                        <p class="text-gray-500">A distraction-free interface with beautiful design for easy reading. Focus on the teachings without unnecessary clutter.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Choose Us Section -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6">
+                <div class="text-center max-w-4xl mx-auto reveal">
+                     <h2 class="text-3xl md:text-4xl font-bold">Why Choose <span class="accent-text">Our Gita App?</span></h2>
+                     <p class="text-gray-600 mt-4 mb-8">The Bhagavad Gita is one of the greatest spiritual texts in the world. However, most apps are cluttered or require internet. Our app solves this by providing:</p>
+                     <ul class="space-y-4 text-gray-700 text-left inline-block">
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span><strong class="font-semibold text-gray-800">Full Offline Access:</strong> Read the complete Bhagavad Gita anytime, anywhere.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span><strong class="font-semibold text-gray-800">Daily Inspiration:</strong> Shloka reminders to start your day with wisdom.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span><strong class="font-semibold text-gray-800">Easy Translations:</strong> Clear meanings in Hindi, Sanskrit, and English.</span>
+                        </li>
+                         <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span><strong class="font-semibold text-gray-800">Progress Tracker:</strong> A guide to help you build a consistent reading habit.</span>
+                        </li>
+                         <li class="flex items-start">
+                            <svg class="w-6 h-6 text-red-500 mr-3 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg>
+                            <span><strong class="font-semibold text-gray-800">Peaceful Study:</strong> A modern and clean design for focused reading.</span>
+                        </li>
+                     </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Who Can Benefit Section -->
+        <section class="py-16 md:py-24">
+            <div class="container mx-auto px-6 text-center">
+                <div class="reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold">A Guide for Everyone</h2>
+                    <p class="text-gray-600 mt-2 max-w-2xl mx-auto">The Gita's wisdom is universal. This app is for...</p>
+                </div>
+                <div class="mt-10 flex flex-wrap justify-center gap-4 reveal" style="transition-delay: 150ms;">
+                    <span class="bg-red-100 text-red-800 text-base font-medium px-4 py-2 rounded-full">Students seeking life lessons</span>
+                    <span class="bg-red-100 text-red-800 text-base font-medium px-4 py-2 rounded-full">Spiritual seekers</span>
+                    <span class="bg-red-100 text-red-800 text-base font-medium px-4 py-2 rounded-full">Beginners wanting easy translations</span>
+                    <span class="bg-red-100 text-red-800 text-base font-medium px-4 py-2 rounded-full">Daily readers with a structured path</span>
+                    <span class="bg-red-100 text-red-800 text-base font-medium px-4 py-2 rounded-full">Anyone seeking peace & self-growth</span>
+                </div>
+            </div>
+        </section>
+        
+        <!-- How Gita Helps Section -->
+        <section class="py-16 md:py-24 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                <div class="max-w-3xl mx-auto reveal">
+                    <h2 class="text-3xl md:text-4xl font-bold">How the Gita Helps in Daily Life</h2>
+                    <p class="text-gray-600 mt-4">The teachings of the Bhagavad Gita are not just spiritual, but also practical. Each shloka contains wisdom for handling stress, improving focus, making decisions, and living with purpose. With daily verses and offline access, this app helps you apply the Gita’s timeless lessons in your everyday life.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="py-20 md:py-32 bg-gray-100">
+             <div class="container mx-auto text-center px-6 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Start Your Spiritual Journey Today</h2>
+                <p class="text-lg md:text-xl max-w-3xl mx-auto mb-8 text-gray-600">Download the Offline Bhagavad Gita App and let the wisdom of Lord Krishna guide you toward peace, clarity, and self-realization.</p>
+                <div class="flex justify-center items-center gap-4 flex-wrap">
+                    <a href="#">
+                         <img src="https://play.google.com/intl/en_us/badges/static/images/badges/en_badge_web_generic.png" alt="Get it on Google Play" class="h-16 hover:opacity-90 transition-opacity">
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-200 py-6">
+        <div class="container mx-auto px-6 text-center text-gray-600">
+            <p>&copy; 2025 Gita. All Rights Reserved.</p>
+            <p class="text-sm mt-2">The Bhagavad Gita in your pocket — offline, simple, and inspiring.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.reveal').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
+
